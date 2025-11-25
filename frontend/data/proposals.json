@@ -1,0 +1,6 @@
+{
+  "id": 1,
+  "title": "My First DAO Proposal",
+  "description": "This is a sample proposal for the community to vote on.",
+  "options": ["Yes", "No", "Abstain"]
+}
